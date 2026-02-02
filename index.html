@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3CIT | Infrastructure & Communications Specialists</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), 
+                        url('https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .service-card:hover {
+            transform: translateY(-12px);
+            border-color: #2563eb;
+        }
+
+        .brand-pill {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #475569;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-600 text-white px-3 py-1 rounded font-black text-3xl">
+                        3C<span class="text-blue-300">IT</span>
+                    </div>
+                    <div class="hidden sm:block leading-none">
+                        <span class="block font-extrabold text-xl tracking-tight text-slate-800">SOLUTIONS</span>
+                        <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-blue-600">Infrastructure Specialists</span>
+                    </div>
+                </div>
+                
+                <div class="hidden lg:flex items-center space-x-10 font-semibold">
+                    <a href="#about" class="text-slate-700 hover:text-blue-600 transition">About</a>
+                    <a href="#cabling" class="text-slate-700 hover:text-blue-600 transition">Cabling</a>
+                    <a href="#networking" class="text-slate-700 hover:text-blue-600 transition">Networking & Support</a>
+                    <a href="#contact" class="bg-slate-900 text-white px-6 py-3 rounded-md hover:bg-blue-600 transition">Request Quote</a>
+                </div>
+
+                <button id="mobile-menu-button" class="lg:hidden text-slate-900">
+                    <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-slate-900 z-[60] hidden flex flex-col items-center justify-center space-y-8 text-white text-2xl font-bold">
+        <button id="close-menu" class="absolute top-8 right-8"><i class="fa-solid fa-xmark"></i></button>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#cabling" class="mobile-link">Cabling</a>
+        <a href="#networking" class="mobile-link">Networking</a>
+        <a href="#contact" class="bg-blue-600 px-8 py-3 rounded-full">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center hero-bg text-white pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-8">
+                <div class="inline-block bg-blue-600 text-white px-4 py-1 font-bold text-sm uppercase tracking-widest mb-6">
+                    Established 2002 | 22 Years of Excellence
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-[1.1] mb-6">
+                    Structured Cabling & <br>
+                    <span class="text-blue-500">Managed IT Infrastructure.</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-10 max-w-2xl leading-relaxed">
+                    Industry-leading installation and support for Voice, Data, Fiber, and UCaaS. We provide the physical and digital backbone for Canada's growing enterprises.
+                </p>
+                <div class="flex flex-wrap gap-5">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-10 py-5 rounded-md font-bold text-lg transition shadow-xl shadow-blue-900/20">
+                        Start Your Project
+                    </a>
+                    <div class="flex items-center gap-4 px-6 border-l border-slate-700">
+                        <span class="text-3xl font-bold">22+</span>
+                        <span class="text-xs uppercase font-bold tracking-tighter text-slate-400">Years Industry<br>Experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- The 3Cs - Pillars -->
+    <section id="about" class="py-24 bg-slate-50 border-b">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group">
+                    <div class="text-6xl font-black text-slate-200 group-hover:text-blue-100 transition duration-500">01</div>
+                    <h3 class="text-3xl font-extrabold -mt-6 mb-4">Canadian</h3>
+                    <p class="text-slate-600 leading-relaxed">Proudly Canadian owned and operated, providing localized expertise with national standards of excellence across all provinces.</p>
+                </div>
+                <div class="group">
+                    <div class="text-6xl font-black text-slate-200 group-hover:text-blue-100 transition duration-500">02</div>
+                    <h3 class="text-3xl font-extrabold -mt-6 mb-4">Consulting</h3>
+                    <p class="text-slate-600 leading-relaxed">Strategic technology roadmapping including Legacy Telecommunications migration, UCaaS strategy, and infrastructure audits.</p>
+                </div>
+                <div class="group">
+                    <div class="text-6xl font-black text-slate-200 group-hover:text-blue-100 transition duration-500">03</div>
+                    <h3 class="text-3xl font-extrabold -mt-6 mb-4">Contracting</h3>
+                    <p class="text-slate-600 leading-relaxed">Reliable execution and deployment of complex IT contracts, from single-site installs to national rollouts and maintenance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cabling Services -->
+    <section id="cabling" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4">Division One</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold mb-6 text-slate-900">Structured Cabling Solutions</h3>
+                <p class="text-slate-600 text-lg">Precision installation for modern communication environments. We ensure your physical layer is future-proofed.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-8 border border-slate-100 bg-slate-50 rounded-2xl service-card">
+                    <i class="fa-solid fa-tower-broadcast text-blue-600 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">Voice & Data</h4>
+                    <p class="text-slate-500 text-sm">Certified Cat6, Cat6A, and legacy voice copper infrastructure.</p>
+                </div>
+                <div class="p-8 border border-slate-100 bg-slate-50 rounded-2xl service-card">
+                    <i class="fa-solid fa-bolt-lightning text-blue-600 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">Fiber Optics</h4>
+                    <p class="text-slate-500 text-sm">Single-mode & multi-mode fiber backbones, splicing, and testing.</p>
+                </div>
+                <div class="p-8 border border-slate-100 bg-slate-50 rounded-2xl service-card">
+                    <i class="fa-solid fa-tv text-blue-600 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">A/V & Paging</h4>
+                    <p class="text-slate-500 text-sm">Audio/Visual cabling and integrated paging system deployments.</p>
+                </div>
+                <div class="p-8 border border-slate-100 bg-slate-50 rounded-2xl service-card">
+                    <i class="fa-solid fa-phone-volume text-blue-600 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">Legacy Support</h4>
+                    <p class="text-slate-500 text-sm">Maintenance for older telecommunications and traditional PBX systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Networking & Support Section -->
+    <section id="networking" class="py-24 bg-slate-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-blue-500 font-bold uppercase tracking-widest text-sm mb-4">Division Two</h2>
+                    <h3 class="text-4xl md:text-5xl font-extrabold mb-8 leading-tight">Elite Networking & <br>Endpoint Support</h3>
+                    <p class="text-slate-400 text-lg mb-8">We partner with global hardware leaders to deliver secure, high-performance environments. From your firewall to the CEO's desktop, we manage it all.</p>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-slate-500 tracking-widest block mb-4">Network Infrastructure</span>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">Cisco</span>
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">Fortigate</span>
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">Netgear</span>
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">Grandstream</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase text-slate-500 tracking-widest block mb-4">PC & Server Brands</span>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">Lenovo</span>
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">Dell</span>
+                                <span class="brand-pill bg-slate-800 border-slate-700 text-white">HP</span>
+                            </div>
+                        </div>
+                        <div class="bg-blue-600/10 border border-blue-500/20 p-6 rounded-xl flex items-start gap-4">
+                            <i class="fa-solid fa-wifi text-blue-500 text-2xl mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-lg text-white">Advanced WiFi Deployments</h5>
+                                <p class="text-sm text-slate-400">Heat-mapping, enterprise-grade access points, and seamless roaming configurations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&q=80&w=800" alt="Networking Hardware" class="rounded-3xl shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                    <div class="absolute -bottom-6 -left-6 bg-blue-600 p-8 rounded-2xl hidden md:block">
+                        <div class="text-4xl font-black italic">UCaaS & VoIP</div>
+                        <div class="text-blue-100 font-bold tracking-widest text-xs uppercase">Modern Communication Specialists</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 border-y py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-center md:text-left">
+                    <h4 class="text-2xl font-extrabold text-slate-900">The 3CIT Advantage</h4>
+                    <p class="text-slate-500">22 years of legacy knowledge combined with modern cloud expertise.</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-12">
+                    <div class="text-center">
+                        <div class="text-4xl font-black text-blue-600">2002</div>
+                        <div class="text-[10px] uppercase font-bold tracking-widest text-slate-400">Year Founded</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-black text-blue-600">VoIP</div>
+                        <div class="text-[10px] uppercase font-bold tracking-widest text-slate-400">Native Support</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-black text-blue-600">100%</div>
+                        <div class="text-[10px] uppercase font-bold tracking-widest text-slate-400">In-House Experts</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-16">
+                <div class="lg:col-span-5">
+                    <h2 class="text-4xl font-extrabold mb-6">Let's build your <br><span class="text-blue-600">digital foundation.</span></h2>
+                    <p class="text-slate-600 mb-10 text-lg">Whether you're moving offices, upgrading your server room, or need managed IT support, 3CIT delivers precision and reliability.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4 p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <i class="fa-solid fa-phone text-blue-600 text-xl"></i>
+                            <div>
+                                <h5 class="font-bold">National Support</h5>
+                                <p class="text-slate-500">1-800-3CIT-TECH</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <i class="fa-solid fa-headset text-blue-600 text-xl"></i>
+                            <div>
+                                <h5 class="font-bold">Managed Services</h5>
+                                <p class="text-slate-500">24/7 Monitoring & Support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-white p-10 rounded-3xl shadow-xl border border-slate-100">
+                    <form id="quoteForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="text-xs font-bold uppercase text-slate-500 mb-2 block">Company Name</label>
+                                <input type="text" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="e.g. Enterprise Ltd">
+                            </div>
+                            <div>
+                                <label class="text-xs font-bold uppercase text-slate-500 mb-2 block">Primary Contact</label>
+                                <input type="text" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="Your Name">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold uppercase text-slate-500 mb-2 block">Primary Interest</label>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                                <label class="flex items-center gap-2 text-sm font-semibold cursor-pointer">
+                                    <input type="checkbox" class="accent-blue-600"> Cabling
+                                </label>
+                                <label class="flex items-center gap-2 text-sm font-semibold cursor-pointer">
+                                    <input type="checkbox" class="accent-blue-600"> Networking
+                                </label>
+                                <label class="flex items-center gap-2 text-sm font-semibold cursor-pointer">
+                                    <input type="checkbox" class="accent-blue-600"> WiFi
+                                </label>
+                                <label class="flex items-center gap-2 text-sm font-semibold cursor-pointer">
+                                    <input type="checkbox" class="accent-blue-600"> Support
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold uppercase text-slate-500 mb-2 block">Project Scope</label>
+                            <textarea rows="4" class="w-full bg-slate-50 border border-slate-200 p-4 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none transition" placeholder="Tell us about your infrastructure needs..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-slate-900 text-white font-black py-5 rounded-lg transition text-lg uppercase tracking-widest shadow-lg shadow-blue-200">
+                            Request Assessment
+                        </button>
+                    </form>
+                    <div id="successMsg" class="hidden text-center py-10">
+                        <i class="fa-solid fa-circle-check text-5xl text-green-500 mb-4"></i>
+                        <h4 class="text-2xl font-bold mb-2">Request Received</h4>
+                        <p class="text-slate-500">Our engineering team will contact you within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-500 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="bg-blue-600 text-white px-2 py-1 rounded font-black text-xl">3C<span class="text-blue-300">IT</span></div>
+                        <span class="font-extrabold text-white">3CIT SOLUTIONS GROUP</span>
+                    </div>
+                    <p class="max-w-xs text-sm leading-relaxed">
+                        Precision communications infrastructure for Canada's commercial, industrial, and retail sectors since 2002.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-16">
+                    <div>
+                        <h5 class="text-white font-bold text-xs uppercase tracking-widest mb-6">Services</h5>
+                        <ul class="space-y-4 text-sm">
+                            <li><a href="#" class="hover:text-blue-500 transition">Fiber Optic Splicing</a></li>
+                            <li><a href="#" class="hover:text-blue-500 transition">UCaaS Support</a></li>
+                            <li><a href="#" class="hover:text-blue-500 transition">Firewall Management</a></li>
+                            <li><a href="#" class="hover:text-blue-500 transition">Data Center Cleanup</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="text-white font-bold text-xs uppercase tracking-widest mb-6">Partners</h5>
+                        <ul class="space-y-4 text-sm font-mono">
+                            <li>CISCO</li>
+                            <li>FORTIGATE</li>
+                            <li>LENOVO</li>
+                            <li>GRANDSTREAM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-[10px] uppercase font-bold tracking-widest flex flex-col md:flex-row justify-between gap-4">
+                <p>© 2024 3CIT SOLUTIONS GROUP INC. ALL RIGHTS RESERVED.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white">Terms</a>
+                    <a href="#" class="hover:text-white">Privacy</a>
+                    <span class="text-blue-600">Proudly Canadian 🇨🇦</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Nav Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled', 'py-2');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('nav-scrolled', 'py-2');
+                nav.classList.add('py-4');
+            }
+        });
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const closeBtn = document.getElementById('close-menu');
+        const menu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => menu.classList.remove('hidden'));
+        closeBtn.addEventListener('click', () => menu.classList.add('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => menu.classList.add('hidden')));
+
+        // Form Logic
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
